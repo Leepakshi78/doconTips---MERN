@@ -17,3 +17,9 @@ const authUser = async (req, res, next) => {
 }
 
 export default authUser;
+
+//otp verification tutorials
+
+
+//https://medium.com/@techsuneel99/building-an-otp-verification-system-with-node-js-and-mongodb-1c70eb3c6171
+//https://github.com/srivarshithdaladuli/Email-OTP-Verification/blob/master/server/src/app.js
